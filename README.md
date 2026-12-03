@@ -1,5 +1,11 @@
 # Hearth
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-hearth — A smart home that never phones home." width="100%">
+</p>
+<!-- visual:end -->
+
 A dashboard for the devices on your own network, and rules that fire on their events. **Every address is a
 local-network address.**
 
