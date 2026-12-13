@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-hearth — A smart home that never phones home." width="100%">
+  <img src="assets/readme/card.svg" alt="app-hearth: A smart home that never phones home." width="100%">
 </p>
 <!-- visual:end -->
 
