@@ -71,6 +71,12 @@ node tests/ui-tests.js        # the page in jsdom — 19 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+88 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026, all red: a public address accepted (4 failures), a rule firing before
 its time (3), the rule ignoring the event name (1), `172.32` counted as local (1), a broken home starting
 empty (4), and a toggle that does nothing (2).
